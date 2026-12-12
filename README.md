@@ -44,8 +44,7 @@ The proposal was submitted on 28 February 2023, the closing date. No result is r
 
 ## What I took from it
 
-<!-- PLACEHOLDER for Elsayed: write 2 to 4 sentences in your own words. -->
-_To be written by the author._
+Putting a proposal together with a team of eight taught me more about scoping than any project since: what to promise, what to leave out, what it costs, and who does which part, all against a fixed deadline.
 
 ## What is not here
 
