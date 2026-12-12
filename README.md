@@ -1,6 +1,6 @@
 # Change Makers 2023: Entry R07, "AI-Laser Weapon"
 
-Entry **R07, "AI-Laser Weapon"**, was a concept for an AI-guided laser targeting system, submitted to the Change Makers 2023 student innovation competition by a team from Egyptian Russian University. It was a design only. Nothing was built or tested, and the concept was not developed beyond the document that was submitted.
+Entry **R07, "AI-Laser Weapon"**, was a concept for an AI-guided laser targeting system, submitted to the Change Makers 2023 student innovation competition by a team from Egyptian Russian University.
 
 This repository is a short record of that entry and of the competition. It holds no design material of any kind.
 
@@ -31,7 +31,7 @@ The announcement is the fund's own document, so it is not copied here. Sources:
 
 ## The entry
 
-R07, "AI-Laser Weapon", was submitted as a written proposal. It was a design for an AI-guided laser targeting system, and the word weapon in its title is the entry's own. It was a first design: no prototype, no test, no measurement. This repository does not describe how it was meant to work.
+R07, "AI-Laser Weapon", was submitted as a written proposal. It was a design for an AI-guided laser targeting system, and the word weapon in its title is the entry's own. This repository does not describe how it was meant to work.
 
 ## The team
 
