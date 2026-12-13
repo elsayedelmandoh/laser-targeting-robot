@@ -37,7 +37,7 @@ R07, "AI-Laser Weapon", was submitted as a written proposal. It was a design for
 ## The team
 
 - Elsayed Elmandoh
-- A team of eight students from Egyptian Russian University, supervised by Dr Tamer Saleh
+- A team of eight students from Egyptian Russian University, supervised by Dr Tamer Saleh, professor in the Faculty of Engineering at Egyptian Russian University - [LinkedIn](https://www.linkedin.com/in/tamersaleh/)
 
 ## Outcome
 
