@@ -49,7 +49,7 @@ Putting a proposal together with a team of eight taught me more about scoping th
 
 ## The pipeline, running
 
-Stage 2 of the pipeline, object detection, recorded as it ran: [laser-targeting-robot, R07 pipeline stage 2: object detection](https://youtu.be/ZG_ixdqtt_M). The clip it runs on is a public CC0 test clip with its credit printed on every frame; it shows the detector's boxes, not the entry's design.
+Stage 2 of the pipeline, object detection, recorded as it ran: [laser-targeting-robot - object detection](https://youtu.be/ZG_ixdqtt_M). The clip it runs on is a public CC0 test clip with its credit printed on every frame; it shows the detector's boxes, not the entry's design.
 
 ## What is not here
 
