@@ -9,6 +9,7 @@ This repository is a short record of that entry and of the competition. It holds
 - [The team](#the-team)
 - [Outcome](#outcome)
 - [What I took from it](#what-i-took-from-it)
+- [The pipeline, running](#the-pipeline-running)
 - [What is not here](#what-is-not-here)
 - [License](#license)
 - [Author](#author)
@@ -45,6 +46,10 @@ The proposal was submitted on 28 February 2023, the closing date. No result is r
 ## What I took from it
 
 Putting a proposal together with a team of eight taught me more about scoping than any project since: what to promise, what to leave out, what it costs, and who does which part, all against a fixed deadline.
+
+## The pipeline, running
+
+Stage 2 of the pipeline, object detection, recorded as it ran: [laser-targeting-robot, R07 pipeline stage 2: object detection](https://youtu.be/ZG_ixdqtt_M). The clip it runs on is a public CC0 test clip with its credit printed on every frame; it shows the detector's boxes, not the entry's design.
 
 ## What is not here
 
